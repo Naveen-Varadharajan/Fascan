@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.env
+
+# Large model weights, dataset photos & runtime/personal sheets
+models/*.onnx
+Database/*.pkl
+dataset/*
+!dataset/.gitkeep
+Sheets/*.xlsx
+~$*.xlsx
